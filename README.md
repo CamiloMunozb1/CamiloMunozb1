@@ -27,7 +27,7 @@ Estas líneas de estudio alimentan el trabajo que hago en Bytes.
 [![My Skills](https://skillicons.dev/icons?i=aws,pytorch,tensorflow&perline=4)](https://skillicons.dev)
 
 ## Contacto
-Linkedin: https://www.linkedin.com/in/camilo-mu%C3%B1oz-0114742a0/
+Linkedin: www.linkedin.com/in/camilo-munoz-0114742a0
 
 
 
