@@ -1,15 +1,21 @@
-## Hi there, am Camilo Muñoz  👋
-Soy un programador junior que a lo largo de 3 años, he aprendido los conceptos basicos de Python junto con git como control de versiones y hace unos meses en el gestor de bases de datos SQLite, mi objetivo es alcanzar a ser un desarrollador enfocado en backend y ciberseguridad. Busco que con mi codigo y conocimientos que alcance en la informatica tener soluciones optimas para los usuarios.
+
+Soy Camilo, desarrollador backend con cuatro años de experiencia en Python. Construyo sistemas con Flask, Git y bases de datos relacionales (SQLite y PostgreSQL). Mi objetivo es crecer hacia el desarrollo y la investigación en inteligencia artificial.
+
+## Mis proyectos actuales:
+- Bytes: startup colombo-venezolana fundada en 2024. Soy cofundador y CTO: lidero el desarrollo tecnológico y la investigación aplicada en IA, junto con Aktham Ghanam.
+- ANA: asistente comercial con IA y avatar 3D para empresas. Dirijo su arquitectura y su stack técnico.
 
 ## Mis intereses:
-* Aprendizaje continuo en las areas del desarrollo de Software.
-* Curiosidad en el mundo backend y ciberseguridad.
-* Pasion por llevar a la tecnologia hasta sus maximas capacidades.
+- Aprendizaje continuo en las áreas del desarrollo de software.
+- Pasión por el backend, ciberseguridad e IA aplicada para ciencia y educación.
+- Investigación de IA especializada. 
   
-## Mis cualidades:
-* Innovador.
-* Apasionado.
-* Colaborativo .
+## Líneas de estudio:
+| Tema | Pregunta que me hago | Estado |
+| :--- | :---: |  ---: |
+| IA simbólica y redes neuronales | ¿Puede un componente simbólico reducir el cómputo que necesitan los modelos? | Lectura y exploración 
+| ¿Reemplazo o continuidad? La condición humana frente a la superinteligencia artificial  | ¿Qué obligaciones tenemos con un sistema artificial que iguale o supere nuestras capacidades cognitivas?  | Lectura y reflexión 
+
 
 <!--
 **CamiloMunozb1/CamiloMunozb1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
