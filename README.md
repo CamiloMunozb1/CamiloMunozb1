@@ -1,4 +1,4 @@
-![saludo](saludo.png)
+![saludo](saludo.jpeg)
 Soy Camilo, desarrollador backend con cuatro años de experiencia en Python. Construyo sistemas con Flask, Git y bases de datos relacionales (SQLite y PostgreSQL). Mi objetivo es crecer hacia el desarrollo y la investigación en inteligencia artificial.
 
 Backend developer with four years of experience in Python. I build systems with Flask, Git, and relational databases (SQLite and PostgreSQL). I'm the co-founder and CTO of Bytes, where I lead the architecture and tech stack of ANA, an AI-powered sales assistant with a 3D avatar. I'm growing toward AI development and research.
